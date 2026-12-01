@@ -1,0 +1,6 @@
+[
+  {"question":"Which patient has low adherence and several missed refills?","expected_patient_ids":["P1003","P1009"]},
+  {"question":"Show claims for patient P1003 with asthma.","expected_patient_ids":["P1003"]},
+  {"question":"Which hypertension patient has an emergency claim?","expected_patient_ids":["P1009"]},
+  {"question":"Find patients taking metformin for type 2 diabetes.","expected_patient_ids":["P1001","P1004"]}
+]

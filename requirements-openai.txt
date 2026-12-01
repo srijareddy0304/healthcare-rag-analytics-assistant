@@ -1,0 +1,1 @@
+-r requirements.txt\nlangchain-core>=0.3,<2\nlangchain-openai>=0.2,<2\nlangchain-chroma>=0.1.4,<2\nchromadb>=0.5,<2\n
